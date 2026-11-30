@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bandingkan Kota - Portal Informasi Cuaca</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand-group">
+      <div class="brand-logo">CUACA</div>
+      <div>
+        <div class="brand-title">Portal Informasi Cuaca REST Client</div>
+        <div class="brand-subtitle">Cepat, Tepat, Akurat, dan Mudah Dipahami • Sumber: Open-Meteo API</div>
+      </div>
+    </div>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="prakiraan.html">Prakiraan 7 Hari</a>
+      <a href="bandingkan.html" class="active">Bandingkan Kota</a>
+      <a href="about.html">Tentang</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="api-badge">Sumber API: Open-Meteo (multi-city)</span>
+      <h1>Perbandingan Cuaca Antar Kota</h1>
+      <p class="muted">Bandingkan kondisi cuaca saat ini di beberapa kota sekaligus.</p>
+
+      <form id="form-tambah-kota" class="search-form">
+        <input type="text" id="input-tambah-kota" placeholder="Tambah kota lain (contoh: Balikpapan)" required />
+        <button type="submit">Tambah Kota</button>
+        <button type="button" id="btn-reset-kota" class="btn-secondary">Reset Kota</button>
+      </form>
+
+      <div id="pesan-bandingkan"></div>
+      <div id="konten-bandingkan" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/bandingkan.js"></script>
+</body>
+</html>
