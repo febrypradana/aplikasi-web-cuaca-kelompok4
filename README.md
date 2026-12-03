@@ -52,3 +52,41 @@ Logika & Konsumsi API: Vanilla JavaScript (ES6+ Fetch API / Async-Await)
 Sumber Data: Open-Meteo Public API & Windy Weather Radar
 
 Kolaborasi Kode: Git & GitHub (Branch & Pull Request workflow)
+
+📁 Struktur Halaman
+portal-informasi-cuaca/
+├── index.html          # Halaman Beranda (Cuaca saat ini, Radar Windy & ringkasan harian)
+├── prakiraan.html      # Halaman Prakiraan Cuaca 7 Hari
+├── bandingkan.html     # Halaman Perbandingan Cuaca Multi-Kota
+├── about.html          # Halaman Tentang Proyek, Dokumentasi API & Tim Pengembang
+├── css/                # File stylesheet tampilan
+├── js/                 # Logika fetch API, manipulasi DOM, dan pengelolaan state kota
+└── README.md           # Dokumentasi proyek
+
+🚀 Cara Menjalankan Proyek
+Clone repositori ini:
+
+Bash
+git clone [https://github.com/username/portal-informasi-cuaca.git](https://github.com/username/portal-informasi-cuaca.git)
+Buka folder proyek menggunakan Visual Studio Code.
+
+Jalankan menggunakan Live Server:
+
+Klik kanan pada file index.html, lalu pilih Open with Live Server (berjalan pada http://127.0.0.1:5500/index.html).
+
+Tidak diperlukan konfigurasi API Key karena Open-Meteo API bersifat terbuka (open-access).
+
+👥 Tim Pengembang (Kelompok 4)
+Kolaborasi pengembangan fitur dan pengelolaan repositori GitHub menggunakan alur cabang (Branch & Pull Request)[cite: 1]:
+
+Peran	Nama Anggota
+Maintainer (Ketua Tim)	Nandana Febry Pradana
+Developer 1	Firda Dwi Agustina
+Developer 2	Yessinta Dwi Rahayu
+Developer 3	Nanda Firstyanto Putra
+
+📸 Pratinjau Aplikasi
+Halaman Beranda: Menampilkan cuaca terkini Kota Kediri, status peringatan dini, dan radar cuaca Windy.
+Halaman Prakiraan 7 Hari: Menampilkan kartu prakiraan suhu maks/min dan peluang hujan selama seminggu.
+Halaman Bandingkan Kota: Menampilkan perbandingan cuaca multi-kota secara berdampingan.
+Halaman Tentang: Menampilkan arsitektur REST Client, spesifikasi Open-Meteo API, dan kredit Kelompok 4.
